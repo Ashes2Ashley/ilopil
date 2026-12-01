@@ -1,0 +1,6 @@
+{
+  "name": "StrataOps — RBAC Data Security & Enrichment Platform",
+  "description": "Custom operations platform implementing strict Role-Based Access Control (RBAC) for PII protection, automated contact enrichment pipeline architecture, and live schema enforcement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
